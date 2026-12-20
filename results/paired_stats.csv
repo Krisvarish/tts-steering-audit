@@ -1,0 +1,19 @@
+comparison,cond_a,cond_b,metric,n,mean_a,mean_b,diff_b_minus_a,ci95_lo,ci95_hi,p_two_sided
+WER split vs alpha=1.2 (LibriSpeech),libri_alpha_1p2,libri_split_alpha,wer_pct,322,3.634,3.5074,-0.1267,-0.6765,0.4323,0.655
+WER dynamic vs alpha=1.2 (LibriSpeech),libri_alpha_1p2,libri_dynamic,wer_pct,322,3.634,3.1473,-0.4868,-1.178,0.1812,0.1634
+WER dynamic vs alpha=0.8 (LibriSpeech),libri_alpha_0p8,libri_dynamic,wer_pct,322,3.1682,3.1473,-0.021,-0.6559,0.6324,0.9468
+UTMOS K=8 vs K=4 (LibriSpeech),libri_svd_k4,libri_svd_k8,utmos,322,2.8704,1.6958,-1.1747,-1.2144,-1.1349,0.0
+UTMOS K=8 vs baseline (LibriSpeech),libri_baseline,libri_svd_k8,utmos,322,3.8639,1.6958,-2.1682,-2.2194,-2.1174,0.0
+UTMOS K=1 vs baseline (LibriSpeech),libri_baseline,libri_svd_k1,utmos,322,3.8639,3.444,-0.4199,-0.4628,-0.3774,0.0
+UTMOS alpha=1.2 vs baseline (LibriSpeech),libri_baseline,libri_alpha_1p2,utmos,322,3.8639,3.0905,-0.7734,-0.8673,-0.6801,0.0
+WER TruS vs baseline (LibriTTS),libritts_baseline,libritts_trus,wer_pct,174,5.1784,10.3778,5.1994,2.5818,8.0746,0.0
+WER dynamic vs TruS (LibriTTS),libritts_trus,libritts_dynamic,wer_pct,174,10.3778,7.8446,-2.5331,-4.7721,-0.5453,0.0084
+UTMOS dynamic vs TruS (LibriTTS),libritts_trus,libritts_dynamic,utmos,174,3.1531,3.1773,0.0242,-0.0314,0.0807,0.3992
+WER TruS vs baseline (VCTK),vctk_baseline,vctk_trus,wer_pct,190,2.9058,7.9625,5.0567,2.348,8.0547,0.0
+WER dynamic vs TruS (VCTK),vctk_trus,vctk_dynamic,wer_pct,190,7.9625,7.1455,-0.817,-3.2487,1.6249,0.507
+UTMOS dynamic vs TruS (VCTK),vctk_trus,vctk_dynamic,utmos,190,2.6761,2.7267,0.0506,-0.013,0.1158,0.118
+WER alpha=1.2 vs baseline (X-Voice),xvoice_baseline,xvoice_flat_a1p2,wer_pct,430,3.0971,5.7772,2.68,1.5968,3.9192,0.0
+WER dynamic vs baseline (X-Voice),xvoice_baseline,xvoice_dynamic,wer_pct,430,3.0971,4.3902,1.293,0.4658,2.2356,0.0014
+WER dynamic vs alpha=1.2 (X-Voice),xvoice_flat_a1p2,xvoice_dynamic,wer_pct,430,5.7772,4.3902,-1.387,-2.4236,-0.3895,0.0052
+UTMOS alpha=1.2 vs baseline (X-Voice),xvoice_baseline,xvoice_flat_a1p2,utmos,430,3.8954,2.151,-1.7444,-1.8254,-1.6631,0.0
+UTMOS dynamic vs alpha=1.2 (X-Voice),xvoice_flat_a1p2,xvoice_dynamic,utmos,430,2.151,2.7998,0.6488,0.5977,0.701,0.0

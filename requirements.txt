@@ -1,0 +1,10 @@
+faster-whisper>=1.0.3
+jiwer>=3.0.0
+transformers>=4.40.0
+speechbrain>=1.0.0
+torch>=2.2.0
+torchaudio>=2.2.0
+huggingface_hub>=0.23.0
+soundfile>=0.12.1
+numpy>=1.26.0
+scipy>=1.11.0

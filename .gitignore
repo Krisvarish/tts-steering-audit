@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+eval_out/
+eval_out_bundle.zip
+paper/
+neurocomputing_submission.zip
+.DS_Store
